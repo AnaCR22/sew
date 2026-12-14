@@ -8,7 +8,7 @@
     <fecha>2026-09-09</fecha>
     <tiempoGanador>PT4H7M15S</tiempoGanador>
     <velocidadGanador unidad = "kilometros/hora">44.9</velocidadGanador>
-    <desnivel unidad="metros">1084</desnivel>
+    <desnivel unidad="metros">930</desnivel>
     <ciudadInicial>Dos Hermanas</ciudadInicial>
     <ciudadFinal>Sevilla</ciudadFinal>
     <tipo>llana</tipo>
@@ -25,16 +25,16 @@
     </referencias>
 
     <fotografias>
-        <fotografia descripcion="Fotografia de la ciudad de salida: Dos Hermmanas">./multimedia/salida.jpg</fotografia>    
-        <fotografia descripcion="Fotografia de la ciudad de meta: Sevilla">./multimedia/meta.jpg</fotografia>    
+        <fotografia descripcion="Fotografía de la ciudad de salida: Dos Hermanas">multimedia/salida.jpg</fotografia>    
+        <fotografia descripcion="Fotografía de la ciudad de meta: Sevilla">multimedia/meta.jpg</fotografia>    
     </fotografias>
 
     <videos>
-        <video descripcion="La Vuelta 2026 - Etapa 17: Recorrido y Altimetria">./multimedia/recorrido.mp4</video>    
+        <video descripcion="La Vuelta 2026 - Etapa 17: Recorrido y Altimetría">multimedia/recorrido.mp4</video>    
     </videos>
 
     <sonidos>
-        <sonido descripcion="La Vuelta 2026 - Sprint Final de la Etapa 17">./multimedia/final.m4a</sonido>
+        <sonido descripcion="La Vuelta 2026 - Sprint Final de la Etapa 17">multimedia/final.m4a</sonido>
     </sonidos>
 
     <puntoOrigen>

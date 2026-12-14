@@ -59,20 +59,20 @@ header nav a[aria-current="page"] {
 
 }
 
-/* Especificidad: 003 */
-header + nav > ol {
+/* Especificidad: 012 */
+nav[aria-label="migas"] > ol {
   font-size: 0.8em;
   list-style: none;
   padding: 0;
 }
 
-/* Especificidad: 004 */
-header + nav > ol > li {
+/* Especificidad: 013 */
+nav[aria-label="migas"]  > ol > li {
   display: inline;
 }
 
-/* Especificidad: 014 */
-header + nav > ol > li:last-child {
+/* Especificidad: 023 */
+nav[aria-label="migas"] > ol > li:last-child {
   font-weight: bold;
 }
 
@@ -90,6 +90,11 @@ section:has(picture) > ul > li:nth-child(3) {
 /* Especificidad: 014 */
 section:has(picture) > ul > li:nth-child(4) {
   font-weight: bold;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+  border: none;
 }
 
 @media (max-width: 768px) {

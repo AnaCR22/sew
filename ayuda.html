@@ -15,23 +15,40 @@
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
     <link rel="icon" href="multimedia/favicon.ico"/>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
 </head>
 
 <body>
    <!-- contenido de ayuda.html  -->
     <header>
         <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
         <nav>
             <a href="index.html" title="Volver a la página de inicio del proyecto">Inicio</a>
             <a href="ciclista.html" title="Datos personales y trayectoria del ciclista">Ciclista</a>
             <a href="equipo.html" title="Información sobre el equipo ciclista">Equipo</a>
             <a href="etapa.html" title="Recorrido y datos de la etapa">Etapa</a>
             <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones generales y por etapa">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones generales y por etapa">Clasificaciones</a>
             <a href="juegos.html" title="Pon a prueba lo que sabes sobre la etapa">Juegos</a>
             <a href="ayuda.html" title="Guía de uso del sitio LaVuelta2026" aria-current="page">Ayuda</a>
         </nav>
     </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceso a la zona de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
     <nav aria-label="migas">
         <ol>
@@ -64,11 +81,11 @@
 
         <section>
             <h3>Equipo</h3>
-            <p>En el documento "equipo.html" se ha añadido la sección "Alineación de corredores",
-            con una tarjeta por cada uno de los 8 miembros del equipo. Por el momento las tarjetas
-            contienen datos temporales (nombre, dorsal, fecha de nacimiento y nacionalidad
-            genéricos); en próximas sesiones se sustituirán por la información real de cada
-            corredor.</p>
+            <p>En esta sección podrás conocer al Soudal Quick-Step, el equipo belga en el que compite Mikel Landa. 
+            Al principio se muestran sus datos más destacados: nombre, código UCI, país al que representa, director 
+            deportivo y categoría dentro del ciclismo profesional, además de un enlace a su ficha en la página oficial 
+            de La Vuelta, donde podrás ampliar la información. A continuación aparece la alineación de los ocho corredores 
+            que forman el equipo en esta edición, con el nombre, el dorsal, la fecha de nacimiento y la nacionalidad de cada uno.</p>
         </section>
 
         <section>
@@ -82,11 +99,11 @@
 
         <section>
             <h3>Meteorología</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>En esta sección encontrarás información sobre Dos Hermanas, la ciudad sevillana desde la que parte 
+            la etapa 17 de La Vuelta 2026 con destino a Sevilla. Se muestran sus datos principales, como el país 
+            en el que se encuentra, el gentilicio de sus habitantes y su población, junto con las coordenadas de 
+            su centro urbano. Esta información te ayudará a situar el punto de salida de la etapa y a conocer un 
+            poco mejor la localidad que acoge el inicio de la jornada.</p>
         </section>
 
         <section>
@@ -100,11 +117,12 @@
 
         <section>
             <h3>Juegos</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-            proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>En esta sección podrás poner a prueba lo que sabes sobre la etapa 17 de La Vuelta 2026, entre 
+            Dos Hermanas y Sevilla, respondiendo a un cuestionario con preguntas sobre su número, fecha, lugares 
+            de salida y llegada, tipo de etapa, hito más destacado, longitud y desnivel. También podrás indicar 
+            la dificultad que crees que tiene la etapa, escribir una breve descripción de ella y añadir tu nombre. 
+            Al enviar tus respuestas, aparecerá debajo del cuestionario un mensaje con los puntos que has obtenido, 
+            junto con la dificultad y la descripción que has dado.</p>
         </section>
 
         <section>
