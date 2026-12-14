@@ -37,6 +37,19 @@ section:has(video) {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 1em;
+}
+
+/* Especificidad: 003 */
+section:has(video) > img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Especificidad: 003 */
+section:has(video) > audio {
+  width: 100%;
+  max-width: 30em;
 }
 
 /* Especificidad: 002 */

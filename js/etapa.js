@@ -127,6 +127,9 @@ class Etapa {
             seccion.append($("<video>").attr({
                 src: $(video).text().trim(),
                 title: $(video).attr("descripcion"),
+                poster: "multimedia/recorrido-poster.jpg",
+                width: 640,
+                height: 360,
                 controls: true,
                 preload: "metadata"
             }));
