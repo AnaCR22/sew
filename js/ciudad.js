@@ -24,9 +24,8 @@ class Ciudad {
         return  "<ul>"+
                 "<li>Gentilicio: " + this.gentilicio + "</li>" +
                 "<li>Población: " + this.poblacion + "</li>" +
-                "</ul>"
+                "</ul>";
     }
-
 
     escribeCoordenadas(){
         const section = document.querySelector("h2 + section");
@@ -78,7 +77,9 @@ class Ciudad {
         seccion.append($("<h3>").text("El tiempo meteorológico hoy (" + hoy + ")"));
         seccion.append($("<img>").attr({
             src: "https://openweathermap.org/img/wn/" + icono + "@2x.png",
-            alt: descripcion
+            alt: descripcion,
+            width: 100,
+            height: 100
         }));
 
         const lista = $("<ul>");

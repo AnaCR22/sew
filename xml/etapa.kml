@@ -40,7 +40,6 @@
         <altitudeMode>clampToGround</altitudeMode>
         <coordinates>-5.924204,37.226300,31.205398
 -5.923805,37.159788,11.0
--5.838822,37.179212,21.4
 -5.779895,37.184908,49.2
 -5.776030,37.160582,54.7
 -5.761861,37.162215,60.2
@@ -55,19 +54,16 @@
 -5.632251,37.140434,88.6
 -5.647966,37.176843,79.0
 -5.800153,37.304916,44.7
--5.815182,37.327947,59.1
 -5.826000,37.346128,93.4
 -5.748701,37.376244,134.1
 -5.721751,37.388735,161.9
 -5.641643,37.471117,217.1
 -5.707371,37.501348,95.7
 -5.805845,37.507919,53.4
--5.840341,37.523807,33.2
 -5.857646,37.539794,27.3
 -5.922638,37.479494,16.0
 -5.950769,37.483472,11.8
 -5.977843,37.489323,10.7
--5.978899,37.478703,8.6
 -5.971276,37.468861,7.7
 -5.982768,37.422028,9.4
 -6.011156,37.386259,9.8
@@ -78,7 +74,7 @@
     </Placemark>
     <Placemark>
       <name>Los Palacios y Villafranca</name>
-      <description>Distancia desde el origen: 7.9 km</description>
+      <description>Distancia desde el origen: 6.5 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.923805,37.159788,11.0</coordinates>
@@ -86,16 +82,8 @@
       </Point>
     </Placemark>
     <Placemark>
-      <description>Distancia desde el origen: 15.9 km</description>
-      <styleUrl>#estiloAmarillo</styleUrl>
-      <Point>
-        <coordinates>-5.838822,37.179212,21.4</coordinates>
-        <altitudeMode>clampToGround</altitudeMode>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Utrera</name>
-      <description>Distancia desde el origen: 21.5 km</description>
+      <description>Distancia desde el origen: 19.6 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.779895,37.184908,49.2</coordinates>
@@ -120,7 +108,7 @@
     </Placemark>
     <Placemark>
       <name>El Coronil</name>
-      <description>Distancia desde el origen: 39.9 km</description>
+      <description>Distancia desde el origen: 40.6 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.643961,37.081868,95.2</coordinates>
@@ -152,7 +140,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Caleras de la Sierra</name>
       <description>Distancia desde el origen: 58.0 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
@@ -162,7 +149,7 @@
     </Placemark>
     <Placemark>
       <name>Morón de la Frontera</name>
-      <description>Distancia desde el origen: 61.2 km</description>
+      <description>Distancia desde el origen: 60.3 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.463642,37.121205,217.1</coordinates>
@@ -210,16 +197,8 @@
       </Point>
     </Placemark>
     <Placemark>
-      <description>Distancia desde el origen: 104.9 km</description>
-      <styleUrl>#estiloAmarillo</styleUrl>
-      <Point>
-        <coordinates>-5.815182,37.327947,59.1</coordinates>
-        <altitudeMode>clampToGround</altitudeMode>
-      </Point>
-    </Placemark>
-    <Placemark>
       <name>Alcalá de Guadaira</name>
-      <description>Distancia desde el origen: 109.4 km</description>
+      <description>Distancia desde el origen: 105.8 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.826000,37.346128,93.4</coordinates>
@@ -227,7 +206,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>Mairena del Alcor</name>
       <description>Distancia desde el origen: 117.2 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
@@ -236,7 +214,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>El Viso del Alcor</name>
       <description>Distancia desde el origen: 120.2 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
@@ -246,7 +223,7 @@
     </Placemark>
     <Placemark>
       <name>Carmona</name>
-      <description>Distancia desde el origen: 132.2 km</description>
+      <description>Distancia desde el origen: 130.3 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.641643,37.471117,217.1</coordinates>
@@ -270,14 +247,6 @@
       </Point>
     </Placemark>
     <Placemark>
-      <description>Distancia desde el origen: 151.9 km</description>
-      <styleUrl>#estiloAmarillo</styleUrl>
-      <Point>
-        <coordinates>-5.840341,37.523807,33.2</coordinates>
-        <altitudeMode>clampToGround</altitudeMode>
-      </Point>
-    </Placemark>
-    <Placemark>
       <description>Distancia desde el origen: 154.3 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
@@ -294,19 +263,10 @@
       </Point>
     </Placemark>
     <Placemark>
-      <name>La Rinconada</name>
       <description>Distancia desde el origen: 168.5 km</description>
       <styleUrl>#estiloAmarillo</styleUrl>
       <Point>
         <coordinates>-5.977843,37.489323,10.7</coordinates>
-        <altitudeMode>clampToGround</altitudeMode>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <description>Distancia desde el origen: 169.7 km</description>
-      <styleUrl>#estiloAmarillo</styleUrl>
-      <Point>
-        <coordinates>-5.978899,37.478703,8.6</coordinates>
         <altitudeMode>clampToGround</altitudeMode>
       </Point>
     </Placemark>

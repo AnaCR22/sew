@@ -55,9 +55,6 @@ class LectorEtapaXML:
             print(f"Error procesando el archivo XML: {error}")
             return False
 
-    def obtenerNombreEtapa(self):
-        return self.raiz.findtext("u:nombreEtapa", default="Etapa", namespaces=self.ns)
-
     def obtenerLongitudEtapa(self):
         texto = self.raiz.findtext("u:longitudEtapa", namespaces=self.ns)
         return float(texto)
@@ -73,26 +70,33 @@ class LectorEtapaXML:
     def extraerDistanciaAltitud(self, elemento):
         distancia = elemento.findtext("u:distancia", namespaces=self.ns)
         altitud = elemento.findtext("u:punto/u:altitudPunto", namespaces=self.ns)
-        return float(distancia), float(altitud)
+        nombre = elemento.findtext("u:nombrePunto", namespaces=self.ns)
+        return float(distancia), float(altitud), nombre
 
     def obtenerPuntosAnonimos(self):
         anonimos = self.raiz.findall("u:puntosAnonimos/u:puntoAnonimo", self.ns)
         return [self.extraerDistanciaAltitud(a) for a in anonimos]
 
     def obtenerSprints(self):
-        sprints = self.raiz.findall("u:hitos/u:sprintIntermedio", self.ns)
-        return [self.extraerDistanciaAltitud(s) for s in sprints]
+        puntos = []
+        for sprint in self.raiz.findall("u:hitos/u:sprintIntermedio", self.ns):
+            distancia, altitud, _ = self.extraerDistanciaAltitud(sprint)
+            puntos.append((distancia, altitud, "Sprint intermedio"))
+        return puntos
 
     def obtenerPuertos(self):
-        puertos = self.raiz.findall("u:hitos/u:puertoMontana", self.ns)
-        return [self.extraerDistanciaAltitud(p) for p in puertos]
+        puntos = []
+        for puerto in self.raiz.findall("u:hitos/u:puertoMontana", self.ns):
+            distancia, altitud, _ = self.extraerDistanciaAltitud(puerto)
+            puntos.append((distancia, altitud, "Puerto " + puerto.get("categoria")))
+        return puntos
 
     def obtenerPerfilCompleto(self):
         intermedios = self.obtenerPuntosAnonimos() + self.obtenerSprints() + self.obtenerPuertos()
         intermedios.sort(key=lambda punto: punto[0])
 
-        origen = (0.0, self.obtenerAltitudOrigen())
-        final = (self.obtenerLongitudEtapa(), self.obtenerAltitudFinal())
+        origen = (0.0, self.obtenerAltitudOrigen(), "Salida")
+        final = (self.obtenerLongitudEtapa(), self.obtenerAltitudFinal(), "Meta")
 
         return [origen] + intermedios + [final]
     
@@ -100,20 +104,19 @@ class ConversorAltimetria:
     margen = 50
     ancho = 1000
     alto = 600
+    altoPerfil = 250
 
     def __init__(self, rutaEntrada, rutaSalida):
         self.rutaEntrada = rutaEntrada
         self.rutaSalida = rutaSalida
-        self.minDist = 0.0
         self.maxDist = 0.0
-        self.minAlt = 0.0
-        self.maxAlt = 0.0
+        self.maxAlt = 0
 
-    def escalarX(self, x):
-        return self.margen + (x - self.minDist) / (self.maxDist - self.minDist) * (self.ancho - 2 * self.margen)
+    def escalarX(self, distancia):
+        return self.margen + distancia / self.maxDist * (self.ancho - 2 * self.margen)
 
-    def escalarY(self, y):
-        return self.margen + (self.maxAlt - y) / (self.maxAlt - self.minAlt) * (self.alto - 2 * self.margen)
+    def escalarY(self, altitud):
+        return self.alto - self.margen - altitud / self.maxAlt * self.altoPerfil
     
     def ejecutar(self):
         lector = LectorEtapaXML(self.rutaEntrada)
@@ -121,38 +124,42 @@ class ConversorAltimetria:
             return
 
         perfil = lector.obtenerPerfilCompleto()
-        distancias = [p[0] for p in perfil]
         altitudes = [p[1] for p in perfil]
 
-        self.minDist = min(distancias)
-        self.maxDist = max(distancias)
-        self.minAlt = min(altitudes)
-        self.maxAlt = max(altitudes)
+        self.maxDist = lector.obtenerLongitudEtapa()
+        self.maxAlt = (int(max(altitudes)) // 200 + 1) * 200
 
         svg = GeneradorSVG(self.ancho, self.alto)
+        xInicio = self.escalarX(0)
+        xFin = self.escalarX(self.maxDist)
+        yEje = self.escalarY(0)
 
-        puntos = [f"{self.escalarX(d):.2f},{self.escalarY(a):.2f}" for d, a in perfil]
-        points_str = " ".join(puntos)
+        # eje Y con la escala cada 50 m
+        svg.addLine(xInicio, yEje, xInicio, self.escalarY(self.maxAlt),
+                    stroke="gray", strokeWidth="1")
+        for altitud in range(0, self.maxAlt + 1, 50):
+            svg.addText(f"{altitud} m", xInicio - 45, self.escalarY(altitud) + 4, fontSize=11)
 
-        svg.addPolyline(points_str, stroke="red", strokeWidth="3", fill="none")
-        svg.addLine(self.escalarX(self.minDist), self.escalarY(self.minAlt),
-                    self.escalarX(self.maxDist), self.escalarY(self.minAlt),
-                    stroke="black", strokeWidth="2")
-        svg.addLine(self.escalarX(self.minDist), self.escalarY(self.minAlt),
-                    self.escalarX(self.minDist), self.escalarY(self.maxAlt),
-                    stroke="black", strokeWidth="2")
+        puntos = [f"{self.escalarX(d):.2f},{self.escalarY(a):.2f}" for d, a, _ in perfil]
+        puntos.append(f"{xFin:.2f},{yEje:.2f}")
+        puntos.append(f"{xInicio:.2f},{yEje:.2f}")
+        svg.addPolyline(" ".join(puntos), stroke="red", strokeWidth="2", fill="mistyrose")
 
-        svg.addText("Distancia (km)", self.escalarX((self.minDist + self.maxDist) / 2),
-                    self.escalarY(self.minAlt) + 30, fontSize=16, style="text-anchor: middle;")
-        svg.addText("Altitud (m)", self.escalarX(self.minDist) - 40,
-                    self.escalarY((self.minAlt + self.maxAlt) / 2), fontSize=16,
-                    style="writing-mode: tb; glyph-orientation-vertical: 0;")
+        # eje X
+        svg.addLine(xInicio, yEje, xFin, yEje,
+                    stroke="gray", strokeWidth="1")
+        svg.addText("Distancia (km)", (xInicio + xFin) / 2, yEje + 40,
+                    fontSize=13, style="text-anchor: middle;")
 
-        svg.addText(f"{int(self.minDist)}", self.escalarX(self.minDist) - 5, self.escalarY(self.minAlt) + 15, fontSize=12)
-        svg.addText(f"{int(self.maxDist)}", self.escalarX(self.maxDist) - 10, self.escalarY(self.minAlt) + 15, fontSize=12)
-        svg.addText(f"{int(self.minAlt)}", self.escalarX(self.minDist) - 30, self.escalarY(self.minAlt), fontSize=12)
-        svg.addText(f"{int(self.maxAlt)}", self.escalarX(self.minDist) - 30, self.escalarY(self.maxAlt), fontSize=12)
-
+        yNombres = self.escalarY(self.maxAlt) - 10
+        for d, a, nombre in perfil:
+            if nombre is not None:
+                x = self.escalarX(d)
+                svg.addLine(x, yEje, x, yNombres, stroke="black", strokeWidth="1")
+                svg.addText(f"{nombre} / {int(a)} m", x + 4, yNombres - 5, fontSize=13,
+                            style="writing-mode: sideways-lr; font-weight: bold;")
+                svg.addText(f"{d:g}", x, yEje + 18, fontSize=11,
+                            style="text-anchor: middle;")
 
         svg.escribir(self.rutaSalida)
         print(f"Creado el archivo: {self.rutaSalida}")

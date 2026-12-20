@@ -16,18 +16,25 @@ class Formulario {
         const form = event.target.closest("form");
         this.puntuacion = 0;
 
-        form.querySelectorAll("[data-correcta]").forEach(campo => {
-            let respuesta = "";
+        const numero   = form.querySelector('input[name="numero-etapa"]');
+        const fecha    = form.querySelector('input[name="fecha"]');
+        const salida   = form.querySelector('select[name="salida"]');
+        const llegada  = form.querySelector('select[name="llegada"]');
+        const longitud = form.querySelector('input[name="longitud"]');
+        const desnivel = form.querySelector('input[name="desnivel"]');
 
-            if (campo.tagName === "FIELDSET") {
-                const marcado = campo.querySelector("input:checked");
-                if (marcado) respuesta = marcado.value;
-            } else {
-                respuesta = campo.value;
-            }
+        if (numero.value === numero.dataset.correcta) this.puntuacion++;
+        if (fecha.value === fecha.dataset.correcta) this.puntuacion++;
+        if (salida.value === salida.dataset.correcta) this.puntuacion++;
+        if (llegada.value === llegada.dataset.correcta) this.puntuacion++;
+        if (longitud.value === longitud.dataset.correcta) this.puntuacion++;
+        if (desnivel.value === desnivel.dataset.correcta) this.puntuacion++;
 
-            if (respuesta === campo.dataset.correcta) this.puntuacion++;
-        });
+        const tipo = form.querySelector('input[name="tipo-etapa"]:checked');
+        const hito = form.querySelector('input[name="hito"]:checked');
+
+        if (tipo && tipo.value === tipo.closest("fieldset").dataset.correcta) this.puntuacion++;
+        if (hito && hito.value === hito.closest("fieldset").dataset.correcta) this.puntuacion++;
 
         this.dureza = form.querySelector('input[name="dureza"]').value;
         this.descripcion = form.querySelector('textarea[name="descripcion"]').value;

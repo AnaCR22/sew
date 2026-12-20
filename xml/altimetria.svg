@@ -1,12 +1,43 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="384" viewBox="0 0 1000 600">
-  <polyline points="50.00,490.51 88.43,538.39 127.35,513.74 154.59,447.87 168.70,434.83 175.03,421.80 244.11,338.86 276.70,204.74 288.86,180.81 296.16,121.09 332.16,171.09 347.73,50.00 373.03,229.38 413.89,350.47 427.51,354.50 450.38,377.25 545.73,458.53 560.32,424.41 582.22,343.13 620.16,246.68 634.76,180.81 693.14,50.00 727.68,337.68 770.97,437.91 788.97,485.78 800.65,499.76 844.43,526.54 857.08,536.49 869.73,539.10 875.57,544.08 881.89,546.21 907.68,542.18 932.49,541.23 940.27,545.97 945.62,550.00 950.00,545.16" stroke="red" fill="none" stroke-width="3" />
-  <line x1="50.0" y1="550.0" x2="950.0" y2="550.0" stroke="black" stroke-width="2" />
-  <line x1="50.0" y1="550.0" x2="50.0" y2="50.0" stroke="black" stroke-width="2" />
-  <text x="500.0" y="580.0" font-size="16" style="text-anchor: middle;">Distancia (km)</text>
-  <text x="10.0" y="300.0" font-size="16" style="writing-mode: tb; glyph-orientation-vertical: 0;">Altitud (m)</text>
-  <text x="45.0" y="565.0" font-size="12">0</text>
-  <text x="940.0" y="565.0" font-size="12">185</text>
-  <text x="20.0" y="550.0" font-size="12">6</text>
-  <text x="20.0" y="50.0" font-size="12">217</text>
+  <line x1="50.0" y1="550.0" x2="50.0" y2="300.0" stroke="gray" stroke-width="1" />
+  <text x="5.0" y="554.0" font-size="11">0 m</text>
+  <text x="5.0" y="522.75" font-size="11">50 m</text>
+  <text x="5.0" y="491.5" font-size="11">100 m</text>
+  <text x="5.0" y="460.25" font-size="11">150 m</text>
+  <text x="5.0" y="429.0" font-size="11">200 m</text>
+  <text x="5.0" y="397.75" font-size="11">250 m</text>
+  <text x="5.0" y="366.5" font-size="11">300 m</text>
+  <text x="5.0" y="335.25" font-size="11">350 m</text>
+  <text x="5.0" y="304.0" font-size="11">400 m</text>
+  <polyline points="50.00,530.50 81.62,543.12 145.35,519.25 168.70,515.81 175.03,512.38 247.51,490.50 276.70,455.12 288.86,448.81 296.16,433.06 332.16,446.25 343.35,414.31 373.03,461.62 413.89,493.56 427.51,494.62 450.38,500.62 545.73,522.06 564.70,491.62 620.16,466.19 634.76,448.81 683.89,414.31 727.68,490.19 770.97,516.62 800.65,532.94 844.43,540.00 852.70,542.62 869.73,543.31 881.89,545.19 907.68,544.12 932.49,543.88 940.27,545.12 945.62,546.19 950.00,544.91 950.00,550.00 50.00,550.00" stroke="red" fill="mistyrose" stroke-width="2" />
+  <line x1="50.0" y1="550.0" x2="950.0" y2="550.0" stroke="gray" stroke-width="1" />
+  <text x="500.0" y="590.0" font-size="13" style="text-anchor: middle;">Distancia (km)</text>
+  <line x1="50.0" y1="550.0" x2="50.0" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="54.0" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Salida / 31 m</text>
+  <text x="50.0" y="568.0" font-size="11" style="text-anchor: middle;">0</text>
+  <line x1="81.62162162162163" y1="550.0" x2="81.62162162162163" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="85.62162162162163" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Los Palacios y Villafranca / 11 m</text>
+  <text x="81.62162162162163" y="568.0" font-size="11" style="text-anchor: middle;">6.5</text>
+  <line x1="145.35135135135135" y1="550.0" x2="145.35135135135135" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="149.35135135135135" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Utrera / 49 m</text>
+  <text x="145.35135135135135" y="568.0" font-size="11" style="text-anchor: middle;">19.6</text>
+  <line x1="247.51351351351352" y1="550.0" x2="247.51351351351352" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="251.51351351351352" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">El Coronil / 95 m</text>
+  <text x="247.51351351351352" y="568.0" font-size="11" style="text-anchor: middle;">40.6</text>
+  <line x1="343.35135135135135" y1="550.0" x2="343.35135135135135" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="347.35135135135135" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Morón de la Frontera / 217 m</text>
+  <text x="343.35135135135135" y="568.0" font-size="11" style="text-anchor: middle;">60.3</text>
+  <line x1="564.7027027027026" y1="550.0" x2="564.7027027027026" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="568.7027027027026" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Alcalá de Guadaira / 93 m</text>
+  <text x="564.7027027027026" y="568.0" font-size="11" style="text-anchor: middle;">105.8</text>
+  <line x1="683.8918918918919" y1="550.0" x2="683.8918918918919" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="687.8918918918919" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Carmona / 217 m</text>
+  <text x="683.8918918918919" y="568.0" font-size="11" style="text-anchor: middle;">130.3</text>
+  <line x1="852.7027027027027" y1="550.0" x2="852.7027027027027" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="856.7027027027027" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Sprint intermedio / 11 m</text>
+  <text x="852.7027027027027" y="568.0" font-size="11" style="text-anchor: middle;">165</text>
+  <line x1="950.0" y1="550.0" x2="950.0" y2="290.0" stroke="black" stroke-width="1" />
+  <text x="954.0" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Meta / 8 m</text>
+  <text x="950.0" y="568.0" font-size="11" style="text-anchor: middle;">185</text>
 </svg>

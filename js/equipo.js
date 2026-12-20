@@ -1,9 +1,10 @@
 class Ciclista {
-    constructor(nombre, apellidos, dorsal, nacionalidad, fechaNacimiento) {
+    constructor(nombre, apellidos, dorsal, nacionalidad,  nacionalidadCodigo, fechaNacimiento) {
         this.nombre = nombre;
         this.apellidos = apellidos;
         this.dorsal = dorsal;
         this.nacionalidad = nacionalidad;
+        this.nacionalidadCodigo = nacionalidadCodigo;
         this.fechaNacimiento = fechaNacimiento;
     }
 
@@ -34,6 +35,7 @@ class Equipo {
         this.categoria = categoria;
         this.paginaWeb = paginaWeb;
     }
+
     datosBasicos(){
         return this.nombreEquipo + " - " + this.codigoUCI;
     }
@@ -46,7 +48,7 @@ class Equipo {
         return  "<ul>"+
                 "<li>Director: " + this.director + "</li>" +
                 "<li>Categoría: " + this.categoria + "</li>" +
-                "</ul>"
+                "</ul>";
     }
 
     getPaginaWeb(){
@@ -54,7 +56,7 @@ class Equipo {
 
         const a = document.createElement("a");
         a.href = this.paginaWeb;
-        a.textContent = "Pagina web del equipo";
+        a.textContent = "Página web del equipo";
         section.appendChild(a);
     }
 
@@ -75,7 +77,7 @@ class Equipo {
 
     alinearCiclistas(corredores){
         corredores.forEach(c => {
-            const ciclista = new Ciclista(c.nombre, c.apellidos, c.dorsal, c.nacionalidad, c.fecha_nacimiento);
+            const ciclista = new Ciclista(c.nombre, c.apellidos, c.dorsal, c.nacionalidad, c.nacionalidad_codigo, c.fecha_nacimiento);
             this.alineacion.push(ciclista);
         });
     }

@@ -36,13 +36,13 @@ class Carrusel {
         const article = $("<article>");
         article.append($("<h2>").text("Instantáneas de LaVuelta"));
         article.append($("<img>").attr({ src: this.fotografias[0], alt: "Foto relacionada con La Vuelta 2026" }));
-        $("main").append(article);
-
+        $("main > h2").after(article);
+        
         setInterval(this.cambiarFotografia.bind(this), 3000);
     }
 
     cambiarFotografia() {
-        this.actual = (this.actual + 1) % this.fotografias.length;
+        this.actual = this.actual < this.maximo ? this.actual + 1 : 0;
         $("article h2 + img").attr("src", this.fotografias[this.actual]);
     }
 }

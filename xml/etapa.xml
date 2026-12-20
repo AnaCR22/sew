@@ -24,16 +24,16 @@
     </referencias>
 
     <fotografias>
-        <fotografia descripcion="Fotografia de la ciudad de salida: Dos Hermmanas">./multimedia/salida.jpg</fotografia>    
-        <fotografia descripcion="Fotografia de la ciudad de meta: Sevilla">./multimedia/meta.jpg</fotografia>    
+        <fotografia descripcion="Fotografía de la ciudad de salida: Dos Hermanas">multimedia/salida.jpg</fotografia>    
+        <fotografia descripcion="Fotografía de la ciudad de meta: Sevilla">multimedia/meta.jpg</fotografia>    
     </fotografias>
 
     <videos>
-        <video descripcion="La Vuelta 2026 - Etapa 17: Recorrido y Altimetria">./multimedia/recorrido.mp4</video>    
+        <video descripcion="La Vuelta 2026 - Etapa 17: Recorrido y Altimetría">multimedia/recorrido.mp4</video>    
     </videos>
 
     <sonidos>
-        <sonido descripcion="La Vuelta 2026 - Sprint Final de la Etapa 17">./multimedia/final.m4a</sonido>
+        <sonido descripcion="La Vuelta 2026 - Sprint Final de la Etapa 17">multimedia/final.m4a</sonido>
     </sonidos>
 
     <puntoOrigen>
@@ -52,14 +52,14 @@
         </punto>
     </puntoFinal>
 
-        <hitos>
+    <hitos>
         <sprintIntermedio bonificado="true">
             <punto>
                 <longitudPunto unidad="grados">-5.950769</longitudPunto>
                 <latitudPunto unidad="grados">37.483472</latitudPunto>
                 <altitudPunto unidad="metros">11.8</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">165.9</distancia>
+            <distancia unidad="kilometros">165.0</distancia>
         </sprintIntermedio>
     </hitos>
 
@@ -71,15 +71,7 @@
                 <latitudPunto unidad="grados">37.159788</latitudPunto>
                 <altitudPunto unidad="metros">11.0</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">7.9</distancia>
-        </puntoAnonimo>
-        <puntoAnonimo>
-            <punto>
-                <longitudPunto unidad="grados">-5.838822</longitudPunto>
-                <latitudPunto unidad="grados">37.179212</latitudPunto>
-                <altitudPunto unidad="metros">21.4</altitudPunto>
-            </punto>
-            <distancia unidad="kilometros">15.9</distancia>
+            <distancia unidad="kilometros">6.5</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
             <nombrePunto>Utrera</nombrePunto>
@@ -88,7 +80,7 @@
                 <latitudPunto unidad="grados">37.184908</latitudPunto>
                 <altitudPunto unidad="metros">49.2</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">21.5</distancia>
+            <distancia unidad="kilometros">19.6</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
             <punto>
@@ -113,7 +105,7 @@
                 <latitudPunto unidad="grados">37.081868</latitudPunto>
                 <altitudPunto unidad="metros">95.2</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">39.9</distancia>
+            <distancia unidad="kilometros">40.6</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
             <punto>
@@ -140,7 +132,6 @@
             <distancia unidad="kilometros">50.6</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
-            <nombrePunto>Caleras de la Sierra</nombrePunto>
             <punto>
                 <longitudPunto unidad="grados">-5.479329</longitudPunto>
                 <latitudPunto unidad="grados">37.098676</latitudPunto>
@@ -155,7 +146,7 @@
                 <latitudPunto unidad="grados">37.121205</latitudPunto>
                 <altitudPunto unidad="metros">217.1</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">61.2</distancia>
+            <distancia unidad="kilometros">60.3</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
             <punto>
@@ -198,24 +189,15 @@
             <distancia unidad="kilometros">101.9</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
-            <punto>
-                <longitudPunto unidad="grados">-5.815182</longitudPunto>
-                <latitudPunto unidad="grados">37.327947</latitudPunto>
-                <altitudPunto unidad="metros">59.1</altitudPunto>
-            </punto>
-            <distancia unidad="kilometros">104.9</distancia>
-        </puntoAnonimo>
-        <puntoAnonimo>
             <nombrePunto>Alcalá de Guadaira</nombrePunto>
             <punto>
                 <longitudPunto unidad="grados">-5.826000</longitudPunto>
                 <latitudPunto unidad="grados">37.346128</latitudPunto>
                 <altitudPunto unidad="metros">93.4</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">109.4</distancia>
+            <distancia unidad="kilometros">105.8</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
-            <nombrePunto>Mairena del Alcor</nombrePunto>
             <punto>
                 <longitudPunto unidad="grados">-5.748701</longitudPunto>
                 <latitudPunto unidad="grados">37.376244</latitudPunto>
@@ -224,7 +206,6 @@
             <distancia unidad="kilometros">117.2</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
-            <nombrePunto>El Viso del Alcor</nombrePunto>
             <punto>
                 <longitudPunto unidad="grados">-5.721751</longitudPunto>
                 <latitudPunto unidad="grados">37.388735</latitudPunto>
@@ -239,7 +220,7 @@
                 <latitudPunto unidad="grados">37.471117</latitudPunto>
                 <altitudPunto unidad="metros">217.1</altitudPunto>
             </punto>
-            <distancia unidad="kilometros">132.2</distancia>
+            <distancia unidad="kilometros">130.3</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
             <punto>
@@ -259,14 +240,6 @@
         </puntoAnonimo>
         <puntoAnonimo>
             <punto>
-                <longitudPunto unidad="grados">-5.840341</longitudPunto>
-                <latitudPunto unidad="grados">37.523807</latitudPunto>
-                <altitudPunto unidad="metros">33.2</altitudPunto>
-            </punto>
-            <distancia unidad="kilometros">151.9</distancia>
-        </puntoAnonimo>
-        <puntoAnonimo>
-            <punto>
                 <longitudPunto unidad="grados">-5.857646</longitudPunto>
                 <latitudPunto unidad="grados">37.539794</latitudPunto>
                 <altitudPunto unidad="metros">27.3</altitudPunto>
@@ -282,21 +255,12 @@
             <distancia unidad="kilometros">163.3</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
-            <nombrePunto>La Rinconada</nombrePunto>
             <punto>
                 <longitudPunto unidad="grados">-5.977843</longitudPunto>
                 <latitudPunto unidad="grados">37.489323</latitudPunto>
                 <altitudPunto unidad="metros">10.7</altitudPunto>
             </punto>
             <distancia unidad="kilometros">168.5</distancia>
-        </puntoAnonimo>
-        <puntoAnonimo>
-            <punto>
-                <longitudPunto unidad="grados">-5.978899</longitudPunto>
-                <latitudPunto unidad="grados">37.478703</latitudPunto>
-                <altitudPunto unidad="metros">8.6</altitudPunto>
-            </punto>
-            <distancia unidad="kilometros">169.7</distancia>
         </puntoAnonimo>
         <puntoAnonimo>
             <punto>
@@ -340,21 +304,22 @@
         </puntoAnonimo>
     </puntosAnonimos>
 
+
     <clasificadosEtapa>
         <primerClasificado>James Matthew Brennan</primerClasificado>
-        <segundoClasificado diferencia="0:00">Jordi Meeus</segundoClasificado>
-        <tercerClasificado diferencia="0:00">Magnus Cort Nielsen</tercerClasificado>
+        <segundoClasificado diferencia="PT0M0S">Jordi Meeus</segundoClasificado>
+        <tercerClasificado diferencia="PT0M0S">Magnus Cort Nielsen</tercerClasificado>
     </clasificadosEtapa>
 
     <clasificadosGeneral>
         <primerClasificado>Enric Mas</primerClasificado>
-        <segundoClasificado diferencia="2:06">Félix Gall</segundoClasificado>
-        <tercerClasificado diferencia="2:10">Primoz Roglic</tercerClasificado>
+        <segundoClasificado diferencia="PT2M6S">Félix Gall</segundoClasificado>
+        <tercerClasificado diferencia="PT2M10S">Primoz Roglic</tercerClasificado>
     </clasificadosGeneral>
 
     <equipos>
         <primerEquipo>Decathlon CMA CGM Team</primerEquipo>
-        <segundoEquipo diferencia="57:32">XDS Astana Team</segundoEquipo>
-        <tercerEquipo diferencia="1:11:15">Bahrain Victorious</tercerEquipo>
+        <segundoEquipo diferencia="PT57M32S">XDS Astana Team</segundoEquipo>
+        <tercerEquipo diferencia="PT1H11M15S">Bahrain Victorious</tercerEquipo>
     </equipos>
 </etapa>
