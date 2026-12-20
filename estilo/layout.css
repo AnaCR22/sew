@@ -206,4 +206,14 @@ main > div {
   img, video {
     height: auto;
   }
+
+  /* Especificidad: 002 */
+  main pre {
+    overflow-x: auto;
+  }
+
+  /* Especificidad: 001 */
+  main {
+    min-width: 0;
+  }
 }
