@@ -22,10 +22,12 @@ class GeneradorSVG:
         polyline = ET.SubElement(self.raiz, 'polyline', points=points, stroke=stroke, fill=fill)
         polyline.set("stroke-width", str(strokeWidth))
 
-    def addText(self, text, x, y, fontSize=14, style=""):
+    def addText(self, text, x, y, fontSize=14, style="", transform=""):
         attrs = {"x": str(x), "y": str(y), "font-size": str(fontSize)}
         if style:
             attrs["style"] = style
+        if transform:
+            attrs["transform"] = transform    
         ET.SubElement(self.raiz,'text', attrs).text = text
 
     def escribir(self, nombreArchivoSVG):
@@ -157,7 +159,7 @@ class ConversorAltimetria:
                 x = self.escalarX(d)
                 svg.addLine(x, yEje, x, yNombres, stroke="black", strokeWidth="1")
                 svg.addText(f"{nombre} / {int(a)} m", x + 4, yNombres - 5, fontSize=13,
-                            style="writing-mode: sideways-lr; font-weight: bold;")
+                            style="font-weight: bold;", transform=f"rotate(-90 {x + 4} {yNombres - 5})")
                 svg.addText(f"{d:g}", x, yEje + 18, fontSize=11,
                             style="text-anchor: middle;")
 

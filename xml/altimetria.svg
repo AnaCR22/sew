@@ -14,30 +14,30 @@
   <line x1="50.0" y1="550.0" x2="950.0" y2="550.0" stroke="gray" stroke-width="1" />
   <text x="500.0" y="590.0" font-size="13" style="text-anchor: middle;">Distancia (km)</text>
   <line x1="50.0" y1="550.0" x2="50.0" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="54.0" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Salida / 31 m</text>
+  <text x="54.0" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 54.0 285.0)">Salida / 31 m</text>
   <text x="50.0" y="568.0" font-size="11" style="text-anchor: middle;">0</text>
   <line x1="81.62162162162163" y1="550.0" x2="81.62162162162163" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="85.62162162162163" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Los Palacios y Villafranca / 11 m</text>
+  <text x="85.62162162162163" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 85.62162162162163 285.0)">Los Palacios y Villafranca / 11 m</text>
   <text x="81.62162162162163" y="568.0" font-size="11" style="text-anchor: middle;">6.5</text>
   <line x1="145.35135135135135" y1="550.0" x2="145.35135135135135" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="149.35135135135135" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Utrera / 49 m</text>
+  <text x="149.35135135135135" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 149.35135135135135 285.0)">Utrera / 49 m</text>
   <text x="145.35135135135135" y="568.0" font-size="11" style="text-anchor: middle;">19.6</text>
   <line x1="247.51351351351352" y1="550.0" x2="247.51351351351352" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="251.51351351351352" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">El Coronil / 95 m</text>
+  <text x="251.51351351351352" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 251.51351351351352 285.0)">El Coronil / 95 m</text>
   <text x="247.51351351351352" y="568.0" font-size="11" style="text-anchor: middle;">40.6</text>
   <line x1="343.35135135135135" y1="550.0" x2="343.35135135135135" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="347.35135135135135" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Morón de la Frontera / 217 m</text>
+  <text x="347.35135135135135" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 347.35135135135135 285.0)">Morón de la Frontera / 217 m</text>
   <text x="343.35135135135135" y="568.0" font-size="11" style="text-anchor: middle;">60.3</text>
   <line x1="564.7027027027026" y1="550.0" x2="564.7027027027026" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="568.7027027027026" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Alcalá de Guadaira / 93 m</text>
+  <text x="568.7027027027026" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 568.7027027027026 285.0)">Alcalá de Guadaira / 93 m</text>
   <text x="564.7027027027026" y="568.0" font-size="11" style="text-anchor: middle;">105.8</text>
   <line x1="683.8918918918919" y1="550.0" x2="683.8918918918919" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="687.8918918918919" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Carmona / 217 m</text>
+  <text x="687.8918918918919" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 687.8918918918919 285.0)">Carmona / 217 m</text>
   <text x="683.8918918918919" y="568.0" font-size="11" style="text-anchor: middle;">130.3</text>
   <line x1="852.7027027027027" y1="550.0" x2="852.7027027027027" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="856.7027027027027" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Sprint intermedio / 11 m</text>
+  <text x="856.7027027027027" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 856.7027027027027 285.0)">Sprint intermedio / 11 m</text>
   <text x="852.7027027027027" y="568.0" font-size="11" style="text-anchor: middle;">165</text>
   <line x1="950.0" y1="550.0" x2="950.0" y2="290.0" stroke="black" stroke-width="1" />
-  <text x="954.0" y="285.0" font-size="13" style="writing-mode: sideways-lr; font-weight: bold;">Meta / 8 m</text>
+  <text x="954.0" y="285.0" font-size="13" style="font-weight: bold;" transform="rotate(-90 954.0 285.0)">Meta / 8 m</text>
   <text x="950.0" y="568.0" font-size="11" style="text-anchor: middle;">185</text>
 </svg>
