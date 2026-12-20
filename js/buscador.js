@@ -33,6 +33,9 @@ class Buscador {
             const new_text = node.textContent.replaceAll(regexp, "<mark>$&</mark>");
             node.parentElement.innerHTML = new_text;
         });
+
+        const primera = document.querySelector("mark");
+        if (primera) primera.scrollIntoView({ behavior: "smooth", block: "center" });
     }
 
     limpiar_busqueda() {

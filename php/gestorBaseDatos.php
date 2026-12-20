@@ -529,7 +529,7 @@ class GestorBaseDatos
         }
 
         $fecha = DateTime::createFromFormat("Y-m-d", $fila["fecha"]);
-        return $fila["salida"] . " > " . $fila["llegada"] . " – " . $fecha->format("d/m/Y");
+        return $fila["salida"] . " > " . $fila["llegada"] . " - " . $fecha->format("d/m/Y");
     }
 
     /* TODO: Clasificación individual de una etapa concreta */
